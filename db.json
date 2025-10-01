@@ -1,0 +1,116 @@
+{
+  "lecturers": [
+    {
+      "id": 1,
+      "expertise": "Full-stack development, Front-end development",
+      "user": {
+        "id": 2,
+        "username": "johanp",
+        "firstName": "Johan",
+        "lastName": "Pieck",
+        "email": "johan.pieck@ucll.be",
+        "role": "lecturer"
+      },
+      "courses": [
+        {
+          "id": 1,
+          "name": "Full-stack development",
+          "description": "Learn how to build a full stack web application.",
+          "phase": 2,
+          "credits": 6
+        },
+        {
+          "id": 3,
+          "name": "Front-End Development",
+          "description": "Learn how to build a front-end web application.",
+          "phase": 1,
+          "credits": 6
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "expertise": "Software Engineering, Back-End Development",
+      "user": {
+        "id": 3,
+        "username": "jeroenr",
+        "firstName": "Jeroen",
+        "lastName": "Rombouts",
+        "email": "jeroen.rombouts@ucll.be",
+        "role": "lecturer"
+      },
+      "courses": [
+        {
+          "id": 1,
+          "name": "Full-stack development",
+          "description": "Learn how to build a full stack web application.",
+          "phase": 2,
+          "credits": 6
+        },
+        {
+          "id": 2,
+          "name": "Software Engineering",
+          "description": "Learn how to build and deploy a software application.",
+          "phase": 2,
+          "credits": 6
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "expertise": "Full-Stack development, Back-end Development",
+      "user": {
+        "id": 4,
+        "username": "bramb",
+        "firstName": "Bram",
+        "lastName": "Van Impe",
+        "email": "bram.vanimpe@ucll.be",
+        "role": "lecturer"
+      },
+      "courses": [
+        {
+          "id": 1,
+          "name": "Full-stack development",
+          "description": "Learn how to build a full stack web application.",
+          "phase": 2,
+          "credits": 6
+        },
+        {
+          "id": 4,
+          "name": "Back-end Development",
+          "description": "Learn how to build a REST-API in a back-end application.",
+          "phase": 1,
+          "credits": 6
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "expertise": "Full-Stack development, Front-end Development",
+      "user": {
+        "id": 5,
+        "username": "rubenn",
+        "firstName": "Ruben",
+        "lastName": "Naudts",
+        "email": "ruben.naudts@ucll.be",
+        "role": "lecturer"
+      },
+      "courses": [
+        {
+          "id": 1,
+          "name": "Full-stack development",
+          "description": "Learn how to build a full stack web application.",
+          "phase": 2,
+          "credits": 6
+        },
+        {
+          "id": 3,
+          "name": "Front-End Development",
+          "description": "Learn how to build a front-end web application.",
+          "phase": 1,
+          "credits": 6
+        }
+      ]
+    }
+  ]
+}
