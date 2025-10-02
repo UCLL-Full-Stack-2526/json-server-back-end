@@ -112,5 +112,35 @@
         }
       ]
     }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Full-stack development",
+      "description": "Learn how to build a full stack web application.",
+      "phase": 2,
+      "credits": 6
+    },
+    {
+      "id": 2,
+      "name": "Software Engineering",
+      "description": "Learn how to build and deploy a software application.",
+      "phase": 2,
+      "credits": 6
+    },
+    {
+      "id": 3,
+      "name": "Front-End Development",
+      "description": "Learn how to build a front-end web application.",
+      "phase": 1,
+      "credits": 6
+    },
+    {
+      "id": 4,
+      "name": "Back-end Development",
+      "description": "Learn how to build a REST-API in a back-end application.",
+      "phase": 1,
+      "credits": 6
+    }
   ]
 }
